@@ -7,8 +7,8 @@ require "yaml"
 class Sass < Formula
   desc "Stylesheet Preprocessor"
   homepage "https://sass-lang.com"
-  url "https://github.com/sass/dart-sass/archive/1.109.0.tar.gz"
-  sha256 "af600b2934d89a68dd820006ca33df70fe31a6a0492e38b03cc287b82d545d60"
+  url "https://github.com/sass/dart-sass/archive/2.0.0.tar.gz"
+  sha256 "bf2c4cff3d4ee0a85f75f188382090359dbec9b68da8f078d525e5d8782e764e"
   license "MIT"
   head "https://github.com/sass/dart-sass.git", branch: "main"
 
@@ -17,7 +17,7 @@ class Sass < Formula
 
   resource "language" do
     url "https://github.com/sass/sass.git",
-      revision: "5219d88e6c0c51c358a3089fcceec0c9f3345731"
+      revision: "e3c60b567aa687fcc92bd7e7b4012c36e5af743c"
   end
 
   def install
